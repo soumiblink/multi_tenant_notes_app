@@ -274,18 +274,6 @@ npm run db:push      # Push schema to database
 npm run db:seed      # Seed database with test data
 ```
 
-## 🎯 Assignment Requirements Compliance
-
-✅ **Multi-Tenancy**: Shared schema with tenant ID isolation  
-✅ **Authentication**: JWT-based with role-based access  
-✅ **Test Accounts**: All 4 mandatory accounts with "password"  
-✅ **Subscription Gating**: Free (3 notes) vs Pro (unlimited)  
-✅ **Notes CRUD**: Complete API with tenant isolation  
-✅ **Admin Upgrade**: POST /tenants/:slug/upgrade endpoint  
-✅ **Frontend**: Login, notes management, upgrade prompts  
-✅ **Health Check**: GET /api/health returns {"status":"ok"}  
-✅ **CORS**: Enabled for external API access  
-✅ **Vercel Ready**: Configured for seamless deployment  
 
 ## 📞 Support
 
