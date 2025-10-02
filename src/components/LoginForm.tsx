@@ -7,6 +7,7 @@ interface LoginFormProps {
   onLogin: (data: { token: string; user: any }) => void;
 }
 
+
 const LoginForm = ({ onLogin }: LoginFormProps) => {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
@@ -40,6 +41,8 @@ const LoginForm = ({ onLogin }: LoginFormProps) => {
       setLoading(false);
     }
   };
+
+  
 
   const predefinedAccounts = [
     { email: 'admin@acme.test', label: 'Acme Admin', icon: Crown, color: 'text-yellow-500' },
